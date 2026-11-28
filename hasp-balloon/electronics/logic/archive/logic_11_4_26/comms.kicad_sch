@@ -1288,6 +1288,43 @@
 		)
 		(uuid "458df8df-bf25-440e-ab01-babccade92ef")
 	)
+	(text "Channel 1 (T1/R1): Pi UART0, GPIO 14/15.\nChannel 2 (T2/R2): Pi UART2, GPIO 4/5.\n\nJ301 pinout as on the 2026 board (J8):\npin 2 = TX to POPS, pin 3 = RX from POPS,\npin 5 = GND."
+		(exclude_from_sim no)
+		(at 45.72 116.84 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "4ee671d3-a8c9-4638-9dbd-9797c7f1adfa")
+	)
+	(text "Channel 2: POPS"
+		(exclude_from_sim no)
+		(at 105.41 88.9 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "757c8ac0-e2a6-4bf5-b1b2-ed4aa2804ee1")
+	)
+	(text "Channel 1: HASP serial link"
+		(exclude_from_sim no)
+		(at 105.41 59.69 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "e23e39b1-f615-42ac-bfe1-8aaf7062ad0e")
+	)
+	(no_connect
+		(at 123.19 91.44)
+		(uuid "3db23cd0-aa51-4b8a-86f0-1b08db5c7379")
+	)
 	(no_connect
 		(at 88.9 73.66)
 		(uuid "5314831d-5125-4ba6-9d12-4483ed02a0a7")
@@ -1297,8 +1334,28 @@
 		(uuid "5a4de092-2d65-4e44-8a72-c330db01f9f9")
 	)
 	(no_connect
+		(at 123.19 109.22)
+		(uuid "71e377f6-57d2-4011-a0e3-2c2c461bd04a")
+	)
+	(no_connect
+		(at 123.19 93.98)
+		(uuid "932ef83e-a492-4476-95ca-031e9d310b0a")
+	)
+	(no_connect
+		(at 123.19 104.14)
+		(uuid "b793e384-2701-4267-9479-a1874d329819")
+	)
+	(no_connect
 		(at 123.19 68.58)
 		(uuid "dab2bf58-f77b-40e0-a67c-474274e86e69")
+	)
+	(no_connect
+		(at 123.19 99.06)
+		(uuid "e81ffd99-e3e6-47b2-9c4c-ff974571ba59")
+	)
+	(no_connect
+		(at 123.19 106.68)
+		(uuid "f0a3bc99-1d7a-4bd2-9974-bf002457ef7d")
 	)
 	(global_label "UART_RX"
 		(shape input)
@@ -1337,6 +1394,30 @@
 		(uuid "26761e82-4366-4c04-90a1-f9159d16947f")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 100.0494 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "POPS_RS232_RX"
+		(shape input)
+		(at 88.9 71.12 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "353afba6-6d08-4001-b83f-4e73f7e4e7e2")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 95.4533 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1397,6 +1478,30 @@
 			)
 		)
 	)
+	(global_label "POPS_RS232_TX"
+		(shape input)
+		(at 123.19 96.52 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "6041ec51-58ad-4891-98b1-97b77d500e81")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 111.4963 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
 	(global_label "RS232_TX"
 		(shape input)
 		(at 123.19 63.5 180)
@@ -1411,6 +1516,102 @@
 		(uuid "6e221ac9-5a01-4c4e-baeb-10db86463c62")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 110.4761 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "POPS_UART_RX"
+		(shape input)
+		(at 63.5 73.66 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "8b9416ad-bb70-4643-b2a5-7e6e214af21d")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 51.8063 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "POPS_RS232_TX"
+		(shape input)
+		(at 88.9 68.58 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "904b285c-4968-4395-9d18-e8ba9cdde16b")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 95.4533 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "POPS_RS232_RX"
+		(shape input)
+		(at 123.19 101.6 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "addbafe6-d13b-4d5a-92b5-476173bf1ab6")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 111.4963 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "POPS_UART_TX"
+		(shape input)
+		(at 63.5 71.12 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "b100e12e-c991-40c6-97fb-b840c744c6e9")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 51.8063 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1983,150 +2184,6 @@
 			)
 		)
 	)
-	(global_label "POPS_UART_TX"
-		(shape input)
-		(at 63.5 71.12 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "b100e12e-c991-40c6-97fb-b840c744c6e9")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 51.8063 71.12 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
-	(global_label "POPS_UART_RX"
-		(shape input)
-		(at 63.5 73.66 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "8b9416ad-bb70-4643-b2a5-7e6e214af21d")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 51.8063 73.66 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
-	(global_label "POPS_RS232_TX"
-		(shape input)
-		(at 88.9 68.58 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "904b285c-4968-4395-9d18-e8ba9cdde16b")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 95.4533 68.58 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
-	(global_label "POPS_RS232_RX"
-		(shape input)
-		(at 88.9 71.12 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "353afba6-6d08-4001-b83f-4e73f7e4e7e2")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 95.4533 71.12 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
-	(global_label "POPS_RS232_TX"
-		(shape input)
-		(at 123.19 96.52 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "6041ec51-58ad-4891-98b1-97b77d500e81")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 111.4963 96.52 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
-	(global_label "POPS_RS232_RX"
-		(shape input)
-		(at 123.19 101.6 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "addbafe6-d13b-4d5a-92b5-476173bf1ab6")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 111.4963 101.6 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
 	(symbol
 		(lib_id "power:GND")
 		(at 123.19 111.76 270)
@@ -2204,62 +2261,5 @@
 				)
 			)
 		)
-	)
-	(no_connect
-		(at 123.19 91.44)
-		(uuid "3db23cd0-aa51-4b8a-86f0-1b08db5c7379")
-	)
-	(no_connect
-		(at 123.19 93.98)
-		(uuid "932ef83e-a492-4476-95ca-031e9d310b0a")
-	)
-	(no_connect
-		(at 123.19 99.06)
-		(uuid "e81ffd99-e3e6-47b2-9c4c-ff974571ba59")
-	)
-	(no_connect
-		(at 123.19 104.14)
-		(uuid "b793e384-2701-4267-9479-a1874d329819")
-	)
-	(no_connect
-		(at 123.19 106.68)
-		(uuid "f0a3bc99-1d7a-4bd2-9974-bf002457ef7d")
-	)
-	(no_connect
-		(at 123.19 109.22)
-		(uuid "71e377f6-57d2-4011-a0e3-2c2c461bd04a")
-	)
-	(text "Channel 1: HASP serial link"
-		(exclude_from_sim no)
-		(at 105.41 59.69 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "e23e39b1-f615-42ac-bfe1-8aaf7062ad0e")
-	)
-	(text "Channel 2: POPS"
-		(exclude_from_sim no)
-		(at 105.41 88.9 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "757c8ac0-e2a6-4bf5-b1b2-ed4aa2804ee1")
-	)
-	(text "Channel 1 (T1/R1): Pi UART0, GPIO 14/15.\nChannel 2 (T2/R2): Pi UART2, GPIO 4/5\n(dtoverlay=uart2-pi5, /dev/ttyAMA2).\nJ301 pinout as on the 2026 board (J8):\npin 2 = TX to POPS, pin 3 = RX from POPS,\npin 5 = GND. Check it against POPS."
-		(exclude_from_sim no)
-		(at 45.72 116.84 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "4ee671d3-a8c9-4638-9dbd-9797c7f1adfa")
 	)
 )

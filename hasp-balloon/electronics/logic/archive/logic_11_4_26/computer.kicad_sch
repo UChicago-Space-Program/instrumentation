@@ -1263,7 +1263,7 @@
 		)
 		(uuid "5d5cb43e-996f-42f8-858f-023be9b2422d")
 	)
-	(text "Spare GPIO: 7, 16, 19, 20, 25, 26 (header pins 26, 36, 35, 38, 22, 37).\nGPIO 19 is a hardware-PWM pin.\nUART0 (GPIO 14/15) = HASP serial; UART2 (GPIO 4/5, dtoverlay=uart2-pi5) = POPS."
+	(text "Spare GPIO: 7, 16, 19, 20, 25, 26 (header pins 26, 36, 35, 38, 22, 37).\nGPIO 19 is a hardware-PWM pin.\nUART0 (GPIO 14/15) = HASP serial; UART2 (GPIO 4/5) = POPS."
 		(exclude_from_sim no)
 		(at 81.28 130.81 0)
 		(effects
@@ -1723,6 +1723,30 @@
 		(uuid "dc95bdef-ec67-4e49-89fb-926a35712e61")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 180.4828 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "RTD1_CS"
+		(shape input)
+		(at 172.72 86.36 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "e34d953d-83e6-4174-818f-5aaa79d23214")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 179.2733 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2210,30 +2234,6 @@
 					(reference "#PWR0202")
 					(unit 1)
 				)
-			)
-		)
-	)
-	(global_label "RTD1_CS"
-		(shape input)
-		(at 172.72 86.36 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "e34d953d-83e6-4174-818f-5aaa79d23214")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 179.2733 86.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
 			)
 		)
 	)
