@@ -1,0 +1,4 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "PASCAL_Logic") (type "KiCad") (uri "${KIPRJMOD}/../logic_board/lib/PASCAL_Logic.pretty") (options "") (descr "Shared with the logic_board project: NTC 0603, Molex PicoBlade/Pico-Lock and the other PASCAL logic footprints"))
+)

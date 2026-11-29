@@ -1,0 +1,261 @@
+(footprint "AllSensors_DLHR_E1BD_DIP-8_W16.00mm"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Amphenol All Sensors DLHR series, E1BD package: 8-pin DIP, 2.54 mm pitch, 16.00 mm (0.630 in) row spacing, barbed dual ports on the same side, pointing out past pins 4/5 (Port A low on the base, Port B on the lid; positive pressure goes to Port B). Holes per suggested pad layout PAD-03 (finished 0.89-0.99 mm), DS-0350 Rev C (https://www.allsensors.com/hubfs/Product-Data-Sheets/DS-0350.pdf). Outline and 3D from All Sensors E1BD.step.")
+	(tags "pressure sensor differential DLHR All Sensors DIP-8")
+	(property "Reference" "REF**"
+		(at 8 -4.2 0)
+		(layer "F.SilkS")
+		(uuid "fd896827-ece8-46cf-a4c1-8d6ab3d0b8a3")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "AllSensors_DLHR_E1BD_DIP-8_W16.00mm"
+		(at 8 14 0)
+		(layer "F.Fab")
+		(uuid "bab9d22c-cef5-4f77-b2c0-b332f9d1029e")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "771dbc3b-e720-4465-9276-33827e0bd080")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "971311f0-b915-46e8-996d-22b8b84bc73d")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr through_hole)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -1 -1.25)
+		(end 1 -1.25)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "d9a3ca8f-2849-4a07-8d04-cc7aa2b360bc")
+	)
+	(fp_rect
+		(start 1.98 -1.71)
+		(end 14.2 9.53)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "b27b3079-cc02-4b64-a0b1-69a7aa88131b")
+	)
+	(fp_rect
+		(start -1.3 -3.04)
+		(end 17.3 12.77)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "61697212-6291-4a39-a144-d10d219ad608")
+	)
+	(fp_rect
+		(start 2.1 -2.54)
+		(end 14.08 10.16)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "8d123b0a-37bb-4fd9-87a3-e5a8c508206e")
+	)
+	(fp_rect
+		(start 2.1 -1.59)
+		(end 14.08 9.41)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "df6baeb0-5f76-4b47-97fc-cb78707e53a2")
+	)
+	(fp_rect
+		(start 5.461 9.41)
+		(end 7.691 12.27)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "ff8d2733-55e1-408f-8a24-7b1fb46d7f4d")
+	)
+	(fp_rect
+		(start 8.816 9.41)
+		(end 11.046 12.27)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "ce923536-71ae-4c0a-b704-666a9e6675c1")
+	)
+	(fp_text user "A"
+		(at 6.576 10.6 0)
+		(layer "F.SilkS")
+		(uuid "9fc9046d-6861-4fb6-aa76-abefe02b467c")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.12)
+			)
+		)
+	)
+	(fp_text user "B"
+		(at 9.931 10.6 0)
+		(layer "F.SilkS")
+		(uuid "91c2b9df-5169-4b17-9a9f-ce8388a3049a")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.12)
+			)
+		)
+	)
+	(fp_text user "A"
+		(at 6.576 13.2 0)
+		(layer "F.Fab")
+		(uuid "69880ce6-4253-412f-b360-8c335184c102")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.12)
+			)
+		)
+	)
+	(fp_text user "${REFERENCE}"
+		(at 8 3.81 0)
+		(layer "F.Fab")
+		(uuid "cf81db36-c52e-4c06-b3b2-deb8d7b2472a")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_text user "B"
+		(at 9.931 13.2 0)
+		(layer "F.Fab")
+		(uuid "867aaae9-7c05-457e-8454-61470c738302")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.12)
+			)
+		)
+	)
+	(pad "1" thru_hole rect
+		(at 0 0)
+		(size 1.6 1.6)
+		(drill 0.95)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "091182d5-1c0b-44d9-8380-8491d0509b4f")
+	)
+	(pad "2" thru_hole circle
+		(at 0 2.54)
+		(size 1.6 1.6)
+		(drill 0.95)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "56ffad23-44f5-4c23-a97a-28287605f23a")
+	)
+	(pad "3" thru_hole circle
+		(at 0 5.08)
+		(size 1.6 1.6)
+		(drill 0.95)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "ff95d197-100c-4c3e-bb19-c5742513c8b2")
+	)
+	(pad "4" thru_hole circle
+		(at 0 7.62)
+		(size 1.6 1.6)
+		(drill 0.95)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "d857705d-9ae7-49af-861f-daf0f8b2d029")
+	)
+	(pad "5" thru_hole circle
+		(at 16 7.62)
+		(size 1.6 1.6)
+		(drill 0.95)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "31412832-e5bb-40ee-8dc5-bf69edfbe6cc")
+	)
+	(pad "6" thru_hole circle
+		(at 16 5.08)
+		(size 1.6 1.6)
+		(drill 0.95)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "7c832d82-9d01-4546-96f8-12419b241266")
+	)
+	(pad "7" thru_hole circle
+		(at 16 2.54)
+		(size 1.6 1.6)
+		(drill 0.95)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "f9cb76d4-6bde-4fc5-9f3f-d95336122bc6")
+	)
+	(pad "8" thru_hole circle
+		(at 16 0)
+		(size 1.6 1.6)
+		(drill 0.95)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "e3a8989c-8c84-4b88-8692-4f377f1f9ac5")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/../logic_board/lib/PASCAL_Logic.3dshapes/AllSensors_DLHR_E1BD.step"
+		(offset
+			(xyz 6.886 -34.048 -20.13)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 90 180 270)
+		)
+	)
+)

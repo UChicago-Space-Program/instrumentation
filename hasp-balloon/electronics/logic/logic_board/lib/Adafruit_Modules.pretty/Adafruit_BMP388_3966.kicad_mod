@@ -2,7 +2,7 @@
 	(version 20260206)
 	(generator "pcbnew")
 	(layer "F.Cu")
-	(descr "Adafruit BMP388 precision pressure/temperature breakout, STEMMA QT version (product 3966). I2C when CS is left open (pulled up on the module); address 0x77 with SDO open, 0x76 with SDO to GND. INT is the sensor interrupt output. One 1x8 header. Pad positions from Adafruit's published Eagle board (github.com/adafruit). Board outline on F.Fab.")
+	(descr "Adafruit BMP388 precision pressure/temperature breakout, STEMMA QT version (product 3966). I2C when CS is left open (pulled up on the module); address 0x77 with SDO open, 0x76 with SDO to GND. INT is the sensor interrupt output. One 1x8 header. Pad positions from Adafruit's published Eagle board (github.com/adafruit). Board outline on F.Fab. 3D: Adafruit_CAD_Parts model (MIT licence) on 2.54 mm male headers.")
 	(tags "Adafruit breakout module 3966")
 	(property "Reference" "REF**"
 		(at 8.89 -16.74 0)
@@ -121,6 +121,28 @@
 		(drill 1)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
+	)
+	(model "${KIPRJMOD}/lib/Adafruit_Modules.3dshapes/Adafruit_BMP388_3966.step"
+		(offset
+			(xyz -3.8 -2.54 2.54)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+	(model "${KIPRJMOD}/lib/Adafruit_Modules.3dshapes/PinHeader_1x08_P2.54mm_Vertical.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 270)
+		)
 	)
 	(embedded_fonts no)
 )

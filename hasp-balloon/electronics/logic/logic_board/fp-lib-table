@@ -1,0 +1,7 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "PASCAL_Logic") (type "KiCad") (uri "${KIPRJMOD}/lib/PASCAL_Logic.pretty") (options "") (descr "PASCAL 2027 logic board footprints, 3D models in lib/PASCAL_Logic.3dshapes"))
+	(lib (name "PASCAL_Power") (type "KiCad") (uri "${KIPRJMOD}/lib/PASCAL_Power.pretty") (options "") (descr "PASCAL 2027 power board footprints, 3D models in lib/PASCAL_Power.3dshapes"))
+	(lib (name "Adafruit_Modules") (type "KiCad") (uri "${KIPRJMOD}/lib/Adafruit_Modules.pretty") (options "") (descr "Header footprints for the Adafruit breakouts (pad positions from Adafruit's Eagle boards)"))
+	(lib (name "MAX3110E") (type "KiCad") (uri "${KIPRJMOD}/lib/MAX3110E.pretty") (options "") (descr "UltraLibrarian footprints for MAX3110EEWI (2026 design; not used in 2027)"))
+)

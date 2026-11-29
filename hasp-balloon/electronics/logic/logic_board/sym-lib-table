@@ -1,0 +1,7 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "PASCAL_Logic") (type "KiCad") (uri "${KIPRJMOD}/lib/PASCAL_Logic.kicad_sym") (options "") (descr "PASCAL 2027 logic board parts: Raspberry Pi 5 header, MS5607, TMP36, MCP3201, DLHR-L02D, DE-9, plunger servo"))
+	(lib (name "PASCAL_Power") (type "KiCad") (uri "${KIPRJMOD}/lib/PASCAL_Power.kicad_sym") (options "") (descr "PASCAL 2027 power board parts: LT8610A buck, TPS281C30 high-side switch, INA219 current monitor, DMN61D8LQ heater MOSFET"))
+	(lib (name "Adafruit_Modules") (type "KiCad") (uri "${KIPRJMOD}/lib/Adafruit_Modules.kicad_sym") (options "") (descr "Adafruit breakouts: RS232 Pal 5987, MAX31865 3328, ADS7830 5836, MCP23017 5346, BMP388 3966, BMP280 2651"))
+	(lib (name "MAX3110E") (type "KiCad") (uri "${KIPRJMOD}/lib/MAX3110E.kicad_sym") (options "") (descr "UltraLibrarian MAX3110EEWI (2026 design; not used in 2027, the RS232 Pal carries both serial links)"))
+)

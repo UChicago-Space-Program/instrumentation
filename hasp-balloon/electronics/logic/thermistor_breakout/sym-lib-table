@@ -1,0 +1,4 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "PASCAL_Logic") (type "KiCad") (uri "${KIPRJMOD}/../logic_board/lib/PASCAL_Logic.kicad_sym") (options "") (descr "Shared with the logic_board project: Vishay 10k NTC thermistor and the other PASCAL logic parts"))
+)

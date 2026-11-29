@@ -2,12 +2,150 @@
 	(version 20260306)
 	(generator "eeschema")
 	(generator_version "10.0")
-	(uuid 7ebc9e91-94ff-4063-8bf1-fb16b7f8d1cd)
+	(uuid "7ebc9e91-94ff-4063-8bf1-fb16b7f8d1cd")
 	(paper "A4")
 	(lib_symbols)
+	(sheet
+		(at 74.93 15.24)
+		(size 59.69 43.18)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "667ca24a-e043-4174-a9f9-1a6b816d2a9a")
+		(property "Sheetname" "Sensors"
+			(at 74.93 14.5284 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "sensors.kicad_sch"
+			(at 74.93 59.0046 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "logic_board"
+				(path "/7ebc9e91-94ff-4063-8bf1-fb16b7f8d1cd"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 13.97 15.24)
+		(size 59.69 43.18)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "d3366d50-7845-4e70-8de4-65200d818d25")
+		(property "Sheetname" "Computer"
+			(at 13.97 14.5284 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "computer.kicad_sch"
+			(at 13.97 59.0046 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "logic_board"
+				(path "/7ebc9e91-94ff-4063-8bf1-fb16b7f8d1cd"
+					(page "1")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 135.89 15.24)
+		(size 59.69 43.18)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "d92a56c9-9ed6-4757-a6de-fbf2034c2fdd")
+		(property "Sheetname" "External Connectors"
+			(at 135.89 14.5284 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "ext_connectors.kicad_sch"
+			(at 135.89 59.0046 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "logic_board"
+				(path "/7ebc9e91-94ff-4063-8bf1-fb16b7f8d1cd"
+					(page "3")
+				)
+			)
+		)
+	)
 	(sheet_instances
 		(path "/"
-			(page "1")
+			(page "0")
 		)
 	)
 	(embedded_fonts no)

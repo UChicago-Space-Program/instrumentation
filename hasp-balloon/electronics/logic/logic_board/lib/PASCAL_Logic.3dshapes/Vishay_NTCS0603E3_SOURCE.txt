@@ -1,0 +1,7 @@
+Vishay_NTCS0603E3.step
+Source: Vishay, "NTCS0603E3 SMT SMD Resistor Thermistor Vishay with Footprints (RS)"
+        https://www.vishay.com/docs/29138/ntcs0603e3smtsmdresistorthermistorvishaywithfootprintsrs.zip
+        (file NTCS0603E3.STEP, SolidWorks 2020 export dated 2020-04-15; renamed, geometry unchanged)
+Used by: PASCAL_Logic.pretty/NTC_0603_1608Metric_Vishay_NTCS0603E3.kicad_mod (rotate x -90 to stand it up)
+Vishay's 3D-model disclaimer (doc 99917): the model is provided "as is" to support the design process,
+may not be to scale or the latest version, and accuracy is not guaranteed. (c) Vishay Intertechnology, Inc.
