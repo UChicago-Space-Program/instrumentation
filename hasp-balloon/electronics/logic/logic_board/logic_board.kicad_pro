@@ -469,7 +469,7 @@
       "no_connect_dangling": "warning",
       "pin_not_connected": "error",
       "pin_not_driven": "error",
-      "pin_to_pin": "warning",
+      "pin_to_pin": "error",
       "power_pin_not_driven": "error",
       "same_local_global_label": "warning",
       "same_local_global_power": "warning",
@@ -538,7 +538,7 @@
   "schematic": {
     "annotate_start_num": 0,
     "annotation": {
-      "method": 0,
+      "method": 1,
       "sort_order": 0
     },
     "bom_export_filename": "${PROJECTNAME}.csv",
@@ -655,7 +655,7 @@
     },
     "page_layout_descr_file": "",
     "plot_directory": "",
-    "reuse_designators": true,
+    "reuse_designators": false,
     "subpart_first_id": 65,
     "subpart_id_separator": 0,
     "top_level_sheets": [
@@ -665,7 +665,7 @@
         "uuid": "7ebc9e91-94ff-4063-8bf1-fb16b7f8d1cd"
       }
     ],
-    "used_designators": "#FLG1-4,#PWR1-63,A1-3,J1-24,Q1,R1,TH1-2,U1-6",
+    "used_designators": "#FLG1-4,#FLG401,#PWR1-66,#PWR101-103,#PWR201-214,#PWR301-314,#PWR401-414,A1-4,A201,A401-402,J1-24,J101,J401-403,J2(DHLR)401,J7(RTD)401,J:A301-302,J:B301-302,Q1,R1-24,R301-316,TH1-2,TH201,U1-12,U201-204,U:A301,U:B301",
     "variants": []
   },
   "sheets": [
@@ -680,6 +680,10 @@
     [
       "667ca24a-e043-4174-a9f9-1a6b816d2a9a",
       "Sensors"
+    ],
+    [
+      "792f470f-2a6c-4fdb-938f-2c48de32a15a",
+      "Thermistor Array"
     ],
     [
       "d92a56c9-9ed6-4757-a6de-fbf2034c2fdd",

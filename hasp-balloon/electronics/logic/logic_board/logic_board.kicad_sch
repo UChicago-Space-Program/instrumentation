@@ -52,6 +52,52 @@
 		)
 	)
 	(sheet
+		(at 196.85 15.24)
+		(size 59.69 43.18)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "792f470f-2a6c-4fdb-938f-2c48de32a15a")
+		(property "Sheetname" "Thermistor Array"
+			(at 196.85 14.5284 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "thermistors.kicad_sch"
+			(at 196.85 59.0046 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "logic_board"
+				(path "/7ebc9e91-94ff-4063-8bf1-fb16b7f8d1cd"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet
 		(at 13.97 15.24)
 		(size 59.69 43.18)
 		(exclude_from_sim no)
@@ -138,7 +184,7 @@
 		(instances
 			(project "logic_board"
 				(path "/7ebc9e91-94ff-4063-8bf1-fb16b7f8d1cd"
-					(page "3")
+					(page "4")
 				)
 			)
 		)

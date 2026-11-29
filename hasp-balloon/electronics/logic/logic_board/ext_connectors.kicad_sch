@@ -1503,193 +1503,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Connector_Generic:Conn_01x03"
-			(pin_names
-				(offset 1.016)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "J"
-				(at 0 5.08 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "Conn_01x03"
-				(at 0 -5.08 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "connector"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "Connector*:*_1x??_*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "Conn_01x03_1_1"
-				(rectangle
-					(start -1.27 3.81)
-					(end 1.27 -3.81)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-				(rectangle
-					(start -1.27 2.667)
-					(end 0 2.413)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start -1.27 0.127)
-					(end 0 -0.127)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start -1.27 -2.413)
-					(end 0 -2.667)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(pin passive line
-					(at -5.08 2.54 0)
-					(length 3.81)
-					(name "Pin_1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -5.08 0 0)
-					(length 3.81)
-					(name "Pin_2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -5.08 -2.54 0)
-					(length 3.81)
-					(name "Pin_3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "Connector_Generic:Conn_01x04"
 			(pin_names
 				(offset 1.016)
@@ -3095,6 +2908,90 @@
 			(embedded_fonts no)
 		)
 	)
+	(rectangle
+		(start 33.02 185.42)
+		(end 73.66 195.58)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "151e5ec1-1155-455d-918c-8ae11b871a6d")
+	)
+	(rectangle
+		(start 100.33 63.5)
+		(end 143.51 82.55)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "5cfe3815-e6bf-40b4-a99c-d8e186a2fa07")
+	)
+	(rectangle
+		(start 34.29 154.94)
+		(end 71.12 176.53)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "729876ff-c3a7-497b-b987-ffd7adb1778d")
+	)
+	(rectangle
+		(start 13.97 88.9)
+		(end 85.09 130.81)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "82984178-5a40-4e0e-b062-c71358970ae6")
+	)
+	(rectangle
+		(start 20.32 20.32)
+		(end 87.63 64.77)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "b3a2bcd7-423e-42a2-b40e-8713efc75976")
+	)
+	(rectangle
+		(start 99.06 20.32)
+		(end 144.78 52.07)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "c0250135-d021-4c2a-a8fa-02a67a348856")
+	)
+	(rectangle
+		(start 100.33 97.79)
+		(end 153.67 162.56)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "f81459f5-2b0c-4f17-86db-663c6e351756")
+	)
 	(text "Power Interface: (DRAFT)\nSee GPIO Expander for details"
 		(exclude_from_sim no)
 		(at 49.022 85.598 0)
@@ -3105,16 +3002,6 @@
 		)
 		(uuid "1a116cdd-8bee-4fba-aee5-eb4b1dab1c14")
 	)
-	(text "External Thermistor Connectors:\nOnly the on-board connectors are listed in this diagram, but there will need to be \na corresponding piece on the other end. I think the best option is to design a \nsmall PCB that intakes the 01x03 connector, whichever type we choose, and has \nspots for the thermistor and voltage dividing resistor, decreasing the difficulty \nof setting up and installing multiple thermistor arrays around the chassis."
-		(exclude_from_sim no)
-		(at 232.41 33.782 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-		(uuid "203d3b17-9f6b-4e92-9e84-fdd784321a56")
-	)
 	(text "HASP and POPS Serial Adapter: UART protocol for both connections"
 		(exclude_from_sim no)
 		(at 50.546 18.034 0)
@@ -3124,17 +3011,6 @@
 			)
 		)
 		(uuid "288d40b7-fd8d-4750-b532-55a8561ac062")
-	)
-	(text "TODO: get thermistor count approved, get mini PCB idea approved\n"
-		(exclude_from_sim no)
-		(at 231.394 159.004 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-				(color 255 0 0 1)
-			)
-		)
-		(uuid "45048558-4676-4753-8a3d-3443e210b80d")
 	)
 	(text "TODO: clear updated layout with power board responsible persons.\nThis layout is more intuitive and in line with the pinout of the\nGPIO expander itself, and will make more sense when interfacing\nwith the power board. We should consider integrating an ESP32 or\nsome other lightweight chip to manage all of the packet formatting\nto reduce the number of cables traveling between boards, or alternatively,\na ribbon cable between the two boards, since they are stacked and there\nwould be little-to-no shear force on the cable."
 		(exclude_from_sim no)
@@ -3203,9 +3079,9 @@
 		)
 		(uuid "e3a885c1-24a8-4314-89f4-77a4fbd94a2d")
 	)
-	(text "TODO: Confirm layout and get I2C addresses \nfor all relevant components on the power \nboard to record them and ensure no conflicts"
+	(text "TODO: Confirm layout"
 		(exclude_from_sim no)
-		(at 28.448 134.874 0)
+		(at 38.1 133.604 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3232,12 +3108,24 @@
 		(uuid "5c291d33-aae3-4fed-826f-52379c1eaef0")
 	)
 	(no_connect
+		(at 138.43 146.05)
+		(uuid "088f1547-c964-4d40-a9ed-b59b4428c5db")
+	)
+	(no_connect
 		(at 107.95 130.81)
 		(uuid "0eec49da-9cea-4490-901d-c19d110ab9eb")
 	)
 	(no_connect
+		(at 138.43 143.51)
+		(uuid "14235932-89ab-493f-a0d3-04730bfc2a4b")
+	)
+	(no_connect
 		(at 107.95 135.89)
 		(uuid "18f3a48b-5a52-4308-b829-3a0065c5a139")
+	)
+	(no_connect
+		(at 138.43 120.65)
+		(uuid "19ffc6e9-8dc9-40e1-b6cd-cced634b60a0")
 	)
 	(no_connect
 		(at 119.38 39.37)
@@ -3246,6 +3134,10 @@
 	(no_connect
 		(at 58.42 49.53)
 		(uuid "477f5fe3-9299-4e22-abf1-838daf45f667")
+	)
+	(no_connect
+		(at 138.43 148.59)
+		(uuid "487f9c72-237c-4583-b925-c0dce87b9207")
 	)
 	(no_connect
 		(at 58.42 46.99)
@@ -3264,6 +3156,14 @@
 		(uuid "5f8908ad-a48e-4db0-afae-dfe7bac0f626")
 	)
 	(no_connect
+		(at 138.43 125.73)
+		(uuid "7953a0e1-ad85-423d-b916-a311aca79889")
+	)
+	(no_connect
+		(at 138.43 123.19)
+		(uuid "7f9d20eb-39d9-407e-96b6-516b2cb28d0e")
+	)
+	(no_connect
 		(at 107.95 125.73)
 		(uuid "829b81db-674e-4a1d-a93c-431fa831038a")
 	)
@@ -3274,10 +3174,6 @@
 	(no_connect
 		(at 119.38 26.67)
 		(uuid "94c718b5-40fc-4d0c-a85e-8723804d5cb4")
-	)
-	(no_connect
-		(at 138.43 146.05)
-		(uuid "96b808c7-ea85-4908-bc8a-67f61edf1b29")
 	)
 	(no_connect
 		(at 119.38 41.91)
@@ -3298,10 +3194,6 @@
 	(no_connect
 		(at 138.43 151.13)
 		(uuid "e3324184-f556-4c17-a2f6-72208e51a6f5")
-	)
-	(no_connect
-		(at 138.43 148.59)
-		(uuid "e5d219ae-f4ea-43f8-924e-493533e87c35")
 	)
 	(no_connect
 		(at 107.95 123.19)
@@ -3349,13 +3241,23 @@
 	)
 	(wire
 		(pts
-			(xy 62.23 109.22) (xy 54.61 109.22)
+			(xy 64.77 109.22) (xy 54.61 109.22)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "712fd509-897f-45a5-8f09-c6246b7cd773")
+	)
+	(wire
+		(pts
+			(xy 33.02 116.84) (xy 41.91 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7e20f768-b13d-4da7-91da-44197388eabb")
 	)
 	(wire
 		(pts
@@ -3369,13 +3271,23 @@
 	)
 	(wire
 		(pts
-			(xy 34.29 109.22) (xy 41.91 109.22)
+			(xy 31.75 109.22) (xy 41.91 109.22)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "f237e11c-2bb1-4733-b4ac-0f3a262728f4")
+		(uuid "d7a79414-de33-4982-9c3a-456d067e95b9")
+	)
+	(wire
+		(pts
+			(xy 63.5 116.84) (xy 54.61 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f81002bd-3c2c-4b12-ab5d-e723f031b176")
 	)
 	(wire
 		(pts
@@ -3387,28 +3299,8 @@
 		)
 		(uuid "ffd783b4-d209-41b9-95ef-e389aae0650e")
 	)
-	(label "VAC_EN"
-		(at 41.91 116.84 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "06ba42a5-2e85-4ce8-8514-73f33ceb64b7")
-	)
-	(label "PUMP_PWR_FAULT"
-		(at 138.43 133.35 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "19ef3d81-bf98-4714-beec-135d8e8a0447")
-	)
 	(label "6V_STAT"
-		(at 138.43 140.97 0)
+		(at 138.43 138.43 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3417,7 +3309,7 @@
 		)
 		(uuid "2a854d9d-9ed0-4612-9faa-f5a525cb773f")
 	)
-	(label "POPS_RS232_TX"
+	(label "POPS_MAX3232E_TX"
 		(at 119.38 29.21 180)
 		(effects
 			(font
@@ -3467,16 +3359,6 @@
 		)
 		(uuid "5070a3ec-fe69-4d02-8ef5-b788d9aae650")
 	)
-	(label "POPS_EN"
-		(at 54.61 116.84 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "59b8447b-5431-4fd6-a2f7-e4e3dddf3c5f")
-	)
 	(label "HEAT_4_EN"
 		(at 54.61 114.3 0)
 		(effects
@@ -3486,16 +3368,6 @@
 			(justify left bottom)
 		)
 		(uuid "66759ea4-7009-477b-89a3-5e8856b93aa9")
-	)
-	(label "VAC_EN"
-		(at 138.43 123.19 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "723888e4-37a6-428c-9f4b-18f0628eceba")
 	)
 	(label "HEAT_2_EN"
 		(at 54.61 111.76 0)
@@ -3557,16 +3429,6 @@
 		)
 		(uuid "8f4d0099-25cd-4f67-9e38-b68bc54d12eb")
 	)
-	(label "PUMP_PWR_EN"
-		(at 138.43 120.65 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "9765c85a-d469-4588-a812-70c1a4635a5b")
-	)
 	(label "HASP_MAX3232E_TX"
 		(at 120.65 67.31 180)
 		(effects
@@ -3577,16 +3439,6 @@
 		)
 		(uuid "981928c3-691f-49db-b083-5dd938af012a")
 	)
-	(label "PUMP_PWR_FAULT"
-		(at 62.23 109.22 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "99bf16c3-b485-420c-bf2f-6b65bdd68a2c")
-	)
 	(label "12V_STAT"
 		(at 54.61 119.38 0)
 		(effects
@@ -3596,16 +3448,6 @@
 			(justify left bottom)
 		)
 		(uuid "9d1120ad-bb5f-4db8-a79c-08523e528d43")
-	)
-	(label "PUMP_PWR_EN"
-		(at 34.29 109.22 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "9e32e940-b742-4c53-bd21-b23f4a7b668b")
 	)
 	(label "HASP_MAX3232E_TX"
 		(at 58.42 36.83 0)
@@ -3618,7 +3460,7 @@
 		(uuid "a3de5364-11bf-4f14-b974-ec8258f10a7f")
 	)
 	(label "5V_STAT"
-		(at 138.43 143.51 0)
+		(at 138.43 140.97 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3638,7 +3480,7 @@
 		(uuid "ba4516f9-8661-406c-a941-330918ffa38e")
 	)
 	(label "24V_STAT"
-		(at 138.43 135.89 0)
+		(at 138.43 133.35 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3648,7 +3490,7 @@
 		(uuid "bb1e9224-a688-4cb1-8835-f05c52b90ed8")
 	)
 	(label "12V_STAT"
-		(at 138.43 138.43 0)
+		(at 138.43 135.89 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3677,16 +3519,6 @@
 		)
 		(uuid "da56b6a6-7108-4fbb-9437-1204f69db07c")
 	)
-	(label "POPS_EN"
-		(at 138.43 125.73 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "edf70817-8600-45fa-b104-858801aae6db")
-	)
 	(label "HASP_MAX3232E_RX"
 		(at 120.65 69.85 180)
 		(effects
@@ -3697,7 +3529,7 @@
 		)
 		(uuid "f7e5d3ea-2e88-4356-af00-c5507ca5d414")
 	)
-	(label "POPS_RS232_RX"
+	(label "POPS_MAX3232E_RX"
 		(at 119.38 34.29 180)
 		(effects
 			(font
@@ -3706,198 +3538,6 @@
 			(justify right bottom)
 		)
 		(uuid "fd0e1567-4538-4a7c-b118-c185f246e9ca")
-	)
-	(global_label "TH_A_V+"
-		(shape input)
-		(at 204.47 115.57 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "00afb237-e3a6-4006-8379-f95d5155c6e1")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 193.5019 115.57 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
-	(global_label "TH_A_V+"
-		(shape input)
-		(at 247.65 59.69 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "02b59dc9-c4a5-40a1-a796-dc4a2eb906d9")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 236.6819 59.69 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
-	(global_label "TH_6A"
-		(shape input)
-		(at 204.47 118.11 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "07f40776-62d9-47ef-81ee-c96da52ad189")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 195.921 118.11 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
-	(global_label "TH_A_V+"
-		(shape input)
-		(at 204.47 87.63 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "10eecf20-8212-4966-8875-38d7eb28c393")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 193.5019 87.63 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
-	(global_label "TH_4B"
-		(shape input)
-		(at 247.65 90.17 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "1b618b2c-1750-485f-be3d-131db6f458cc")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 238.9196 90.17 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
-	(global_label "TH_6B"
-		(shape input)
-		(at 247.65 118.11 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "1d1cd13d-186c-4f32-a50c-53328143ee50")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 238.9196 118.11 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
-	(global_label "TH_8A"
-		(shape input)
-		(at 204.47 146.05 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "1e72fb29-2799-4948-b936-e075562047df")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 195.921 146.05 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
-	(global_label "TH_5B"
-		(shape input)
-		(at 247.65 104.14 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "22afe56d-db0e-43ef-af26-a122ec1c35f7")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 238.9196 104.14 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
 	)
 	(global_label "F{slash}RTD+"
 		(shape input)
@@ -3947,126 +3587,6 @@
 			)
 		)
 	)
-	(global_label "TH_1A"
-		(shape input)
-		(at 204.47 48.26 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "2f34b8af-a8e6-405a-894f-a18dad97e75c")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 195.921 48.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
-	(global_label "TH_8B"
-		(shape input)
-		(at 247.65 146.05 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "32daa01f-929e-4622-a881-406053b4e276")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 238.9196 146.05 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
-	(global_label "TH_5A"
-		(shape input)
-		(at 204.47 104.14 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "3c0fe654-71f3-49f1-bfa1-4cb394d5e6e9")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 195.921 104.14 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
-	(global_label "TH_A_V+"
-		(shape input)
-		(at 247.65 73.66 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "3d932f75-ae12-43d4-8ad8-1cb9bcad397b")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 236.6819 73.66 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
-	(global_label "TH_3A"
-		(shape input)
-		(at 204.47 76.2 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "4d9a4d1c-0372-482f-aec4-acf3c161f9bc")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 195.921 76.2 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
 	(global_label "HASP_RX"
 		(shape input)
 		(at 33.02 41.91 180)
@@ -4080,78 +3600,6 @@
 		(uuid "4ef72194-9a14-44ce-bd42-8a332b55e072")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 21.6891 41.91 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
-	(global_label "TH_A_V+"
-		(shape input)
-		(at 204.47 73.66 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "52663078-686e-4ca9-886d-dfac396571af")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 193.5019 73.66 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
-	(global_label "TH_2B"
-		(shape input)
-		(at 247.65 62.23 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "57270c5b-c2df-4029-ba43-cdeee2922b92")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 238.9196 62.23 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
-	(global_label "TH_3B"
-		(shape input)
-		(at 247.65 76.2 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "573c3d60-344a-4a42-8b19-7e94ad4ba156")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 238.9196 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4187,30 +3635,6 @@
 			)
 		)
 	)
-	(global_label "TH_A_V+"
-		(shape input)
-		(at 204.47 101.6 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "724b3515-1f82-4262-8bc5-81d3dde48eeb")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 193.5019 101.6 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
 	(global_label "F{slash}RTD-"
 		(shape input)
 		(at 45.72 191.77 180)
@@ -4224,30 +3648,6 @@
 		(uuid "7718065b-5c57-4984-a3d3-7022c290ca3e")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 35.2357 191.77 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
-	(global_label "TH_A_V+"
-		(shape input)
-		(at 204.47 143.51 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "82136b54-59f7-4961-9b29-e94990e2ee3f")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 193.5019 143.51 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4331,9 +3731,9 @@
 			)
 		)
 	)
-	(global_label "TH_A_V+"
+	(global_label "VAC_EN"
 		(shape input)
-		(at 204.47 59.69 180)
+		(at 33.02 116.84 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -4341,105 +3741,9 @@
 			)
 			(justify right)
 		)
-		(uuid "9155fd75-c9c5-4185-928e-7b7063634ca2")
+		(uuid "92728e7a-7282-426c-90de-7d59286634c5")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 193.5019 59.69 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
-	(global_label "TH_A_V+"
-		(shape input)
-		(at 247.65 87.63 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "9254d8f1-3617-4bc7-aee6-134c5c7175de")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 236.6819 87.63 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
-	(global_label "TH_A_V+"
-		(shape input)
-		(at 247.65 129.54 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "969bc9e7-d67b-4b31-9400-2802e5878db7")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 236.6819 129.54 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
-	(global_label "TH_7A"
-		(shape input)
-		(at 204.47 132.08 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "96a002f8-956b-4aef-89b7-3d22f0284184")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 195.921 132.08 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
-	(global_label "TH_2A"
-		(shape input)
-		(at 204.47 62.23 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "99c65625-a458-446a-8fb6-6a97134fb063")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 195.921 62.23 0)
+			(at 23.1405 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4475,9 +3779,9 @@
 			)
 		)
 	)
-	(global_label "TH_4A"
+	(global_label "PUMP_PWR_EN"
 		(shape input)
-		(at 204.47 90.17 180)
+		(at 31.75 109.22 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -4485,105 +3789,9 @@
 			)
 			(justify right)
 		)
-		(uuid "a141c331-93c8-4529-8569-4e9b996f01ec")
+		(uuid "b6a1cb17-cdfc-4004-8d7b-875702d38f6c")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 195.921 90.17 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
-	(global_label "TH_A_V+"
-		(shape input)
-		(at 247.65 45.72 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "ac69fbfd-54a7-48c1-8bee-7998ea2d68ed")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 236.6819 45.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
-	(global_label "TH_A_V+"
-		(shape input)
-		(at 247.65 101.6 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "ad33760a-e61e-4cab-8195-67e8b748e17a")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 236.6819 101.6 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
-	(global_label "TH_A_V+"
-		(shape input)
-		(at 247.65 143.51 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "b3ea86a3-973b-4b4c-be95-a3c6dc58017e")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 236.6819 143.51 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
-	(global_label "TH_1B"
-		(shape input)
-		(at 247.65 48.26 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "b9b8aac9-0501-40da-8aa2-9a3342d143b6")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 238.9196 48.26 0)
+			(at 15.0368 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4643,19 +3851,19 @@
 			)
 		)
 	)
-	(global_label "TH_A_V+"
+	(global_label "PUMP_PWR_FAULT"
 		(shape input)
-		(at 247.65 115.57 180)
+		(at 64.77 109.22 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right)
+			(justify left)
 		)
-		(uuid "d54ea825-ac7d-4f6b-94e9-2fa81f246ee7")
+		(uuid "d5bdc16c-1be8-4db8-b801-ae9bbdcd3de4")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 236.6819 115.57 0)
+			(at 84.5071 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4663,79 +3871,7 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
-			)
-		)
-	)
-	(global_label "TH_A_V+"
-		(shape input)
-		(at 204.47 45.72 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "de00960d-5f86-433b-a0d4-40796dfea8a5")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 193.5019 45.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
-	(global_label "TH_7B"
-		(shape input)
-		(at 247.65 132.08 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "ea07748b-c765-43e9-8ac8-cc932aced3ec")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 238.9196 132.08 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
-	(global_label "TH_A_V+"
-		(shape input)
-		(at 204.47 129.54 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "f7677742-31ea-4a53-9e0a-4a93a4724128")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 193.5019 129.54 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
+				(justify left)
 			)
 		)
 	)
@@ -4760,6 +3896,30 @@
 					(size 1.27 1.27)
 				)
 				(justify right)
+			)
+		)
+	)
+	(global_label "POPS_EN"
+		(shape input)
+		(at 63.5 116.84 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "fe12da45-8538-4084-a906-5d38ca36bb30")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 75.0123 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
 			)
 		)
 	)
@@ -4836,658 +3996,6 @@
 			(project "logic_board"
 				(path "/7ebc9e91-94ff-4063-8bf1-fb16b7f8d1cd/d92a56c9-9ed6-4757-a6de-fbf2034c2fdd"
 					(reference "#PWR01")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector_Generic:Conn_01x03")
-		(at 209.55 104.14 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "04ce2f0a-86d6-449a-b454-42f214e13d79")
-		(property "Reference" "J12"
-			(at 212.09 102.8699 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "Molex Pin-Lock"
-			(at 212.09 105.4099 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 209.55 104.14 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 209.55 104.14 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 209.55 104.14 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "0fb95c83-6a3b-4041-b6f7-03aeace1daaf")
-		)
-		(pin "3"
-			(uuid "7a354fb6-7714-40fb-b3cf-f404068bd0af")
-		)
-		(pin "1"
-			(uuid "f7ec9453-f5fd-49e4-a3f0-50b4f7b7b9d2")
-		)
-		(instances
-			(project "logic_board"
-				(path "/7ebc9e91-94ff-4063-8bf1-fb16b7f8d1cd/d92a56c9-9ed6-4757-a6de-fbf2034c2fdd"
-					(reference "J12")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 247.65 50.8 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "05579685-afd9-4314-bc60-f3a5532dbddb")
-		(property "Reference" "#PWR054"
-			(at 247.65 57.15 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 247.65 55.88 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 247.65 50.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 247.65 50.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 247.65 50.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "8d9dbc4f-f0fb-411a-8d5e-c9c5f24628b7")
-		)
-		(instances
-			(project "logic_board"
-				(path "/7ebc9e91-94ff-4063-8bf1-fb16b7f8d1cd/d92a56c9-9ed6-4757-a6de-fbf2034c2fdd"
-					(reference "#PWR054")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector_Generic:Conn_01x03")
-		(at 209.55 48.26 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "096be5a5-9d76-4b98-a735-c9c8e621be6e")
-		(property "Reference" "J8"
-			(at 212.09 46.9899 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "Molex Pin-Lock"
-			(at 212.09 49.5299 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 209.55 48.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 209.55 48.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 209.55 48.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "93c41aeb-27c5-41b3-9314-19ee2b222022")
-		)
-		(pin "3"
-			(uuid "23685b65-42f0-48b7-9792-7cc145326fbf")
-		)
-		(pin "1"
-			(uuid "ae773759-2995-4f78-9e7f-d8ff5b7254f5")
-		)
-		(instances
-			(project "logic_board"
-				(path "/7ebc9e91-94ff-4063-8bf1-fb16b7f8d1cd/d92a56c9-9ed6-4757-a6de-fbf2034c2fdd"
-					(reference "J8")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector_Generic:Conn_01x03")
-		(at 252.73 76.2 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "0a7c4bf5-ae20-4cfc-8852-3cddabfafd0c")
-		(property "Reference" "J18"
-			(at 255.27 74.9299 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "Molex Pin-Lock"
-			(at 255.27 77.4699 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 252.73 76.2 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 252.73 76.2 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 252.73 76.2 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "4560a95a-025b-489f-bcec-a9837e83dbe5")
-		)
-		(pin "3"
-			(uuid "51b81565-90d3-4085-9ff6-2dadf1626e39")
-		)
-		(pin "1"
-			(uuid "60f09b40-112e-4d95-8003-1640eda1ed5c")
-		)
-		(instances
-			(project "logic_board"
-				(path "/7ebc9e91-94ff-4063-8bf1-fb16b7f8d1cd/d92a56c9-9ed6-4757-a6de-fbf2034c2fdd"
-					(reference "J18")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 247.65 134.62 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "0b31d5cb-b676-466c-9ddf-cae9cad1d231")
-		(property "Reference" "#PWR060"
-			(at 247.65 140.97 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 247.65 139.7 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 247.65 134.62 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 247.65 134.62 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 247.65 134.62 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "b24e5123-0d25-4555-b6cc-b9ccf593136f")
-		)
-		(instances
-			(project "logic_board"
-				(path "/7ebc9e91-94ff-4063-8bf1-fb16b7f8d1cd/d92a56c9-9ed6-4757-a6de-fbf2034c2fdd"
-					(reference "#PWR060")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector_Generic:Conn_01x03")
-		(at 209.55 76.2 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "11c47e7f-7137-49d5-9194-8eca767f79e5")
-		(property "Reference" "J10"
-			(at 212.09 74.9299 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "Molex Pin-Lock"
-			(at 212.09 77.4699 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 209.55 76.2 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 209.55 76.2 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 209.55 76.2 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "5820ae9a-acbb-4e2c-9fce-1c6ea53a1141")
-		)
-		(pin "3"
-			(uuid "0c6861d6-acc4-4933-8731-706b6b42f9b1")
-		)
-		(pin "1"
-			(uuid "7443ff14-fe5a-498c-9973-f44605d79c4a")
-		)
-		(instances
-			(project "logic_board"
-				(path "/7ebc9e91-94ff-4063-8bf1-fb16b7f8d1cd/d92a56c9-9ed6-4757-a6de-fbf2034c2fdd"
-					(reference "J10")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 204.47 78.74 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "28f80bed-da2f-4e06-bb4e-c385f13ddc27")
-		(property "Reference" "#PWR048"
-			(at 204.47 85.09 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 204.47 83.82 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 204.47 78.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 204.47 78.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 204.47 78.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "e04c3f63-35a4-4220-8ac4-bf5e124ac397")
-		)
-		(instances
-			(project "logic_board"
-				(path "/7ebc9e91-94ff-4063-8bf1-fb16b7f8d1cd/d92a56c9-9ed6-4757-a6de-fbf2034c2fdd"
-					(reference "#PWR048")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 247.65 78.74 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "2a2df63f-255d-4a47-bd22-29b4389c10dd")
-		(property "Reference" "#PWR056"
-			(at 247.65 85.09 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 247.65 83.82 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 247.65 78.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 247.65 78.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 247.65 78.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "23132d4f-6704-4790-98c4-34a5a6e163b7")
-		)
-		(instances
-			(project "logic_board"
-				(path "/7ebc9e91-94ff-4063-8bf1-fb16b7f8d1cd/d92a56c9-9ed6-4757-a6de-fbf2034c2fdd"
-					(reference "#PWR056")
 					(unit 1)
 				)
 			)
@@ -5642,261 +4150,6 @@
 			(project "logic_board"
 				(path "/7ebc9e91-94ff-4063-8bf1-fb16b7f8d1cd/d92a56c9-9ed6-4757-a6de-fbf2034c2fdd"
 					(reference "A2")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector_Generic:Conn_01x03")
-		(at 252.73 132.08 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "363a5510-545e-4abd-aae0-5e0451a7af8a")
-		(property "Reference" "J22"
-			(at 255.27 130.8099 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "Molex Pin-Lock"
-			(at 255.27 133.3499 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 252.73 132.08 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 252.73 132.08 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 252.73 132.08 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "15587054-ec1b-49f3-94d5-c2af299875d7")
-		)
-		(pin "3"
-			(uuid "f540e83e-5f68-4025-900f-0b5c9b890772")
-		)
-		(pin "1"
-			(uuid "8bd485e6-70fb-4e9d-8242-7732e5f03f55")
-		)
-		(instances
-			(project "logic_board"
-				(path "/7ebc9e91-94ff-4063-8bf1-fb16b7f8d1cd/d92a56c9-9ed6-4757-a6de-fbf2034c2fdd"
-					(reference "J22")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector_Generic:Conn_01x03")
-		(at 209.55 62.23 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "3a07fd8a-72ed-4804-86c2-0dfe79933794")
-		(property "Reference" "J9"
-			(at 212.09 60.9599 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "Molex Pin-Lock"
-			(at 212.09 63.4999 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 209.55 62.23 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 209.55 62.23 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 209.55 62.23 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "13d3bc0a-80a3-4bfa-a814-8d7f248eed25")
-		)
-		(pin "3"
-			(uuid "f0f9b647-809c-4b1f-a91b-d07053e4586a")
-		)
-		(pin "1"
-			(uuid "a55188cd-4dc4-4937-98e5-50bbf1c6ae77")
-		)
-		(instances
-			(project "logic_board"
-				(path "/7ebc9e91-94ff-4063-8bf1-fb16b7f8d1cd/d92a56c9-9ed6-4757-a6de-fbf2034c2fdd"
-					(reference "J9")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector_Generic:Conn_01x03")
-		(at 252.73 62.23 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "3b857f19-96ed-4d60-aaee-18394111b37f")
-		(property "Reference" "J17"
-			(at 255.27 60.9599 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "Molex Pin-Lock"
-			(at 255.27 63.4999 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 252.73 62.23 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 252.73 62.23 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 252.73 62.23 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "06029a66-3b3b-477d-b670-806e883aab46")
-		)
-		(pin "3"
-			(uuid "84941dd6-7ad0-40af-90e3-2b132b2327b3")
-		)
-		(pin "1"
-			(uuid "de6d503a-0f07-4b1a-bc67-b5ffa5228a6a")
-		)
-		(instances
-			(project "logic_board"
-				(path "/7ebc9e91-94ff-4063-8bf1-fb16b7f8d1cd/d92a56c9-9ed6-4757-a6de-fbf2034c2fdd"
-					(reference "J17")
 					(unit 1)
 				)
 			)
@@ -6059,261 +4312,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector_Generic:Conn_01x03")
-		(at 209.55 132.08 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "4bc2e8bf-e3c6-4f82-be37-458c4a49c76e")
-		(property "Reference" "J14"
-			(at 212.09 130.8099 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "Molex Pin-Lock"
-			(at 212.09 133.3499 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 209.55 132.08 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 209.55 132.08 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 209.55 132.08 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "89af18b6-5895-4e6e-9c22-98bc16145587")
-		)
-		(pin "3"
-			(uuid "9a52d50a-6845-458c-b2ea-91b96d7b86bd")
-		)
-		(pin "1"
-			(uuid "95062c16-6340-456b-92ff-33b9781afd8b")
-		)
-		(instances
-			(project "logic_board"
-				(path "/7ebc9e91-94ff-4063-8bf1-fb16b7f8d1cd/d92a56c9-9ed6-4757-a6de-fbf2034c2fdd"
-					(reference "J14")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector_Generic:Conn_01x03")
-		(at 252.73 146.05 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "4f5258d9-4e78-45af-9eea-3b42d142a0a2")
-		(property "Reference" "J23"
-			(at 255.27 144.7799 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "Molex Pin-Lock"
-			(at 255.27 147.3199 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 252.73 146.05 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 252.73 146.05 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 252.73 146.05 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "05e51a16-777e-4f50-9eff-dbe9f5ff5a2c")
-		)
-		(pin "3"
-			(uuid "2ab3c931-a47a-4011-904e-662af26ee7fa")
-		)
-		(pin "1"
-			(uuid "2098a31e-98f6-4ee7-ae3b-c37f8625448c")
-		)
-		(instances
-			(project "logic_board"
-				(path "/7ebc9e91-94ff-4063-8bf1-fb16b7f8d1cd/d92a56c9-9ed6-4757-a6de-fbf2034c2fdd"
-					(reference "J23")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector_Generic:Conn_01x03")
-		(at 252.73 118.11 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "4f978513-253d-4c92-805a-7b5ce64a15a4")
-		(property "Reference" "J21"
-			(at 255.27 116.8399 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "Molex Pin-Lock"
-			(at 255.27 119.3799 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 252.73 118.11 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 252.73 118.11 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 252.73 118.11 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "a7437b63-042a-4dfb-8997-94ea11591d5c")
-		)
-		(pin "3"
-			(uuid "af65e847-1d81-4910-a1eb-69c9d19fc7a3")
-		)
-		(pin "1"
-			(uuid "e31aeeac-c238-4dac-8568-a622b09009f5")
-		)
-		(instances
-			(project "logic_board"
-				(path "/7ebc9e91-94ff-4063-8bf1-fb16b7f8d1cd/d92a56c9-9ed6-4757-a6de-fbf2034c2fdd"
-					(reference "J21")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Connector_Generic:Conn_01x04")
 		(at 125.73 69.85 0)
 		(unit 1)
@@ -6336,7 +4334,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "Molex Pico-Lock"
+		(property "Value" "HASP Interface"
 			(at 128.27 72.3899 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6347,7 +4345,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_Molex:Molex_Pico-Lock_504050-0491_1x04-1MP_P1.50mm_Horizontal"
 			(at 125.73 69.85 0)
 			(hide yes)
 			(show_name no)
@@ -6592,84 +4590,6 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 204.47 120.65 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "6a71f7a5-2636-4444-835a-b754d00d8497")
-		(property "Reference" "#PWR051"
-			(at 204.47 127 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 204.47 125.73 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 204.47 120.65 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 204.47 120.65 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 204.47 120.65 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "7b320a45-6df0-4a8a-af6e-44a781e8b9b3")
-		)
-		(instances
-			(project "logic_board"
-				(path "/7ebc9e91-94ff-4063-8bf1-fb16b7f8d1cd/d92a56c9-9ed6-4757-a6de-fbf2034c2fdd"
-					(reference "#PWR051")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
 		(at 35.56 104.14 180)
 		(unit 1)
 		(body_style 1)
@@ -6747,169 +4667,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
-		(at 204.47 134.62 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "78b6d6fd-2a39-4c8c-a34c-85faa8b5df59")
-		(property "Reference" "#PWR052"
-			(at 204.47 140.97 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 204.47 139.7 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 204.47 134.62 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 204.47 134.62 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 204.47 134.62 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "f4e1d261-1e17-4a54-b79a-afb73c1751bc")
-		)
-		(instances
-			(project "logic_board"
-				(path "/7ebc9e91-94ff-4063-8bf1-fb16b7f8d1cd/d92a56c9-9ed6-4757-a6de-fbf2034c2fdd"
-					(reference "#PWR052")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector_Generic:Conn_01x03")
-		(at 209.55 90.17 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "7e1d7f6b-9a0b-4d43-b118-e8a902428e40")
-		(property "Reference" "J11"
-			(at 212.09 88.8999 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "Molex Pin-Lock"
-			(at 212.09 91.4399 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 209.55 90.17 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 209.55 90.17 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 209.55 90.17 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "fb036ad6-8de8-4e8f-97e0-1e0e601f476e")
-		)
-		(pin "3"
-			(uuid "94bbb780-0ba0-4cbb-946a-9fedfdcd28cb")
-		)
-		(pin "1"
-			(uuid "39a9cc3d-48a7-44d7-aa96-2f5ad5e2f13c")
-		)
-		(instances
-			(project "logic_board"
-				(path "/7ebc9e91-94ff-4063-8bf1-fb16b7f8d1cd/d92a56c9-9ed6-4757-a6de-fbf2034c2fdd"
-					(reference "J11")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Connector:DE9_Socket")
 		(at 127 34.29 0)
 		(unit 1)
@@ -6932,7 +4689,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "DE9_Socket"
+		(property "Value" "DE9_Socket(POPS)"
 			(at 132.08 35.5599 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6943,7 +4700,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_Dsub:DSUB-9_Socket_Horizontal_P2.77x2.54mm_EdgePinOffset9.40mm"
 			(at 127 34.29 0)
 			(hide yes)
 			(show_name no)
@@ -7007,169 +4764,6 @@
 			(project "logic_board"
 				(path "/7ebc9e91-94ff-4063-8bf1-fb16b7f8d1cd/d92a56c9-9ed6-4757-a6de-fbf2034c2fdd"
 					(reference "J6")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 204.47 92.71 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "854804db-729d-4f33-a700-83984fbe469f")
-		(property "Reference" "#PWR049"
-			(at 204.47 99.06 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 204.47 97.79 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 204.47 92.71 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 204.47 92.71 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 204.47 92.71 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "b62704d3-c512-4764-a1ca-b6c4cbb70526")
-		)
-		(instances
-			(project "logic_board"
-				(path "/7ebc9e91-94ff-4063-8bf1-fb16b7f8d1cd/d92a56c9-9ed6-4757-a6de-fbf2034c2fdd"
-					(reference "#PWR049")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector_Generic:Conn_01x03")
-		(at 209.55 146.05 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "8cde02db-3c7d-4e55-8467-be43920e2a8f")
-		(property "Reference" "J15"
-			(at 212.09 144.7799 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "Molex Pin-Lock"
-			(at 212.09 147.3199 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 209.55 146.05 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 209.55 146.05 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 209.55 146.05 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "3ac3a70e-a009-4889-beea-3f98ec35edcb")
-		)
-		(pin "3"
-			(uuid "d5c63117-0d4f-4664-8536-0c1e78054123")
-		)
-		(pin "1"
-			(uuid "d9802b8e-4d0e-4b0b-be9c-6389d9e39a3c")
-		)
-		(instances
-			(project "logic_board"
-				(path "/7ebc9e91-94ff-4063-8bf1-fb16b7f8d1cd/d92a56c9-9ed6-4757-a6de-fbf2034c2fdd"
-					(reference "J15")
 					(unit 1)
 				)
 			)
@@ -7254,91 +4848,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector_Generic:Conn_01x03")
-		(at 252.73 48.26 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "91c1729d-4b08-4f92-aac0-ae9b1bdd38ab")
-		(property "Reference" "J16"
-			(at 255.27 46.9899 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "Molex Pin-Lock"
-			(at 255.27 49.5299 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 252.73 48.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 252.73 48.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 252.73 48.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "2e751608-e5e4-40ba-9038-992bde55ecf3")
-		)
-		(pin "3"
-			(uuid "f83b932f-92a5-4c3e-9fb3-e78f55acf145")
-		)
-		(pin "1"
-			(uuid "0cb8528d-5573-482e-8a3f-f9da1eac9c7a")
-		)
-		(instances
-			(project "logic_board"
-				(path "/7ebc9e91-94ff-4063-8bf1-fb16b7f8d1cd/d92a56c9-9ed6-4757-a6de-fbf2034c2fdd"
-					(reference "J16")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:GND")
 		(at 118.11 76.2 0)
 		(unit 1)
@@ -7417,91 +4926,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector_Generic:Conn_01x03")
-		(at 252.73 104.14 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "9c291f1e-c221-4f18-918b-815abfa4b349")
-		(property "Reference" "J20"
-			(at 255.27 102.8699 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "Molex Pin-Lock"
-			(at 255.27 105.4099 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 252.73 104.14 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 252.73 104.14 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 252.73 104.14 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "c1a7189a-9f23-4b8f-947b-3f2cba1612d8")
-		)
-		(pin "3"
-			(uuid "4c8ce97b-5eef-45f7-bb23-bff685ea326f")
-		)
-		(pin "1"
-			(uuid "6a2cfa58-387a-4891-bd86-077ab0e444f8")
-		)
-		(instances
-			(project "logic_board"
-				(path "/7ebc9e91-94ff-4063-8bf1-fb16b7f8d1cd/d92a56c9-9ed6-4757-a6de-fbf2034c2fdd"
-					(reference "J20")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Connector_Generic:Conn_01x04")
 		(at 50.8 163.83 0)
 		(unit 1)
@@ -7513,7 +4937,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a40eaf4f-a383-4467-b27a-d31627a03398")
-		(property "Reference" "J2"
+		(property "Reference" "J2(DHLR)"
 			(at 53.34 163.8299 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7535,7 +4959,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_Molex:Molex_Pico-Lock_504050-0491_1x04-1MP_P1.50mm_Horizontal"
 			(at 50.8 163.83 0)
 			(hide yes)
 			(show_name no)
@@ -7583,7 +5007,7 @@
 		(instances
 			(project "logic_board"
 				(path "/7ebc9e91-94ff-4063-8bf1-fb16b7f8d1cd/d92a56c9-9ed6-4757-a6de-fbf2034c2fdd"
-					(reference "J2")
+					(reference "J2(DHLR)")
 					(unit 1)
 				)
 			)
@@ -7747,84 +5171,6 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 247.65 148.59 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "ade30c47-cc6d-49e3-867f-04e7d7ed2b24")
-		(property "Reference" "#PWR061"
-			(at 247.65 154.94 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 247.65 153.67 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 247.65 148.59 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 247.65 148.59 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 247.65 148.59 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "d3825afa-b2cd-4f7d-b1c3-2e0adde58ac2")
-		)
-		(instances
-			(project "logic_board"
-				(path "/7ebc9e91-94ff-4063-8bf1-fb16b7f8d1cd/d92a56c9-9ed6-4757-a6de-fbf2034c2fdd"
-					(reference "#PWR061")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
 		(at 45.72 58.42 0)
 		(unit 1)
 		(body_style 1)
@@ -7896,84 +5242,6 @@
 			(project "logic_board"
 				(path "/7ebc9e91-94ff-4063-8bf1-fb16b7f8d1cd/d92a56c9-9ed6-4757-a6de-fbf2034c2fdd"
 					(reference "#PWR09")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 204.47 50.8 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "b4446910-0d86-4fd8-a26b-87e2c596a506")
-		(property "Reference" "#PWR046"
-			(at 204.47 57.15 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 204.47 55.88 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 204.47 50.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 204.47 50.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 204.47 50.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "024b3602-c282-4714-982d-021a2ae66a42")
-		)
-		(instances
-			(project "logic_board"
-				(path "/7ebc9e91-94ff-4063-8bf1-fb16b7f8d1cd/d92a56c9-9ed6-4757-a6de-fbf2034c2fdd"
-					(reference "#PWR046")
 					(unit 1)
 				)
 			)
@@ -8136,162 +5404,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
-		(at 247.65 92.71 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "bffadc3d-2215-480a-bab1-bfe84e92dd2a")
-		(property "Reference" "#PWR057"
-			(at 247.65 99.06 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 247.65 97.79 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 247.65 92.71 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 247.65 92.71 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 247.65 92.71 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "13e53155-3f5b-41b2-9f0e-64756d17365a")
-		)
-		(instances
-			(project "logic_board"
-				(path "/7ebc9e91-94ff-4063-8bf1-fb16b7f8d1cd/d92a56c9-9ed6-4757-a6de-fbf2034c2fdd"
-					(reference "#PWR057")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 204.47 148.59 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "c075bbeb-66cf-4ae3-a897-6465c43b7aa0")
-		(property "Reference" "#PWR053"
-			(at 204.47 154.94 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 204.47 153.67 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 204.47 148.59 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 204.47 148.59 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 204.47 148.59 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "c2da6ae7-e898-4f89-897c-8d3c5ab10050")
-		)
-		(instances
-			(project "logic_board"
-				(path "/7ebc9e91-94ff-4063-8bf1-fb16b7f8d1cd/d92a56c9-9ed6-4757-a6de-fbf2034c2fdd"
-					(reference "#PWR053")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Connector_Generic:Conn_02x10_Odd_Even")
 		(at 46.99 111.76 0)
 		(unit 1)
@@ -8322,7 +5434,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_Molex:Molex_Micro-Fit_3.0_43045-2018_2x10-1MP_P3.00mm_Vertical"
 			(at 46.99 111.76 0)
 			(hide yes)
 			(show_name no)
@@ -8419,247 +5531,6 @@
 			(project "logic_board"
 				(path "/7ebc9e91-94ff-4063-8bf1-fb16b7f8d1cd/d92a56c9-9ed6-4757-a6de-fbf2034c2fdd"
 					(reference "J4")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector_Generic:Conn_01x03")
-		(at 252.73 90.17 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "c86d6e26-73a1-4715-9b2a-41f16cf29e8a")
-		(property "Reference" "J19"
-			(at 255.27 88.8999 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "Molex Pin-Lock"
-			(at 255.27 91.4399 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 252.73 90.17 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 252.73 90.17 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 252.73 90.17 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "557bf494-adf1-43bb-86e2-efedf0555c13")
-		)
-		(pin "3"
-			(uuid "106ed864-aae3-4b93-aa70-061602d91089")
-		)
-		(pin "1"
-			(uuid "3c2b9d2a-2259-485d-b898-f4fd938386e6")
-		)
-		(instances
-			(project "logic_board"
-				(path "/7ebc9e91-94ff-4063-8bf1-fb16b7f8d1cd/d92a56c9-9ed6-4757-a6de-fbf2034c2fdd"
-					(reference "J19")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 247.65 120.65 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "ca791765-2c76-4fc3-8732-180072058e60")
-		(property "Reference" "#PWR059"
-			(at 247.65 127 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 247.65 125.73 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 247.65 120.65 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 247.65 120.65 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 247.65 120.65 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "6238c287-1292-48be-83b0-20bfbc09a4e2")
-		)
-		(instances
-			(project "logic_board"
-				(path "/7ebc9e91-94ff-4063-8bf1-fb16b7f8d1cd/d92a56c9-9ed6-4757-a6de-fbf2034c2fdd"
-					(reference "#PWR059")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 204.47 106.68 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "cb2660a7-2676-4dd7-859d-9de222526bfd")
-		(property "Reference" "#PWR050"
-			(at 204.47 113.03 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 204.47 111.76 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 204.47 106.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 204.47 106.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 204.47 106.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "4de3425d-b49b-4beb-a1ff-afc49e2cdc2b")
-		)
-		(instances
-			(project "logic_board"
-				(path "/7ebc9e91-94ff-4063-8bf1-fb16b7f8d1cd/d92a56c9-9ed6-4757-a6de-fbf2034c2fdd"
-					(reference "#PWR050")
 					(unit 1)
 				)
 			)
@@ -8822,84 +5693,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
-		(at 204.47 64.77 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "e7e489bf-fc16-4f43-b4f0-16f87657f749")
-		(property "Reference" "#PWR047"
-			(at 204.47 71.12 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 204.47 69.85 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 204.47 64.77 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 204.47 64.77 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 204.47 64.77 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "bd655426-ed3a-409f-827a-664db34ced3f")
-		)
-		(instances
-			(project "logic_board"
-				(path "/7ebc9e91-94ff-4063-8bf1-fb16b7f8d1cd/d92a56c9-9ed6-4757-a6de-fbf2034c2fdd"
-					(reference "#PWR047")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Connector_Generic:Conn_01x02")
 		(at 50.8 189.23 0)
 		(unit 1)
@@ -8911,7 +5704,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "eba36712-e0a4-48b5-8ff4-d167c38d8be2")
-		(property "Reference" "J7"
+		(property "Reference" "J7(RTD)"
 			(at 53.34 189.2299 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8933,7 +5726,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "PASCAL_Logic:Molex_Pico-Lock_504050-0291_1x02-1MP_P1.50mm_Horizontal"
 			(at 50.8 189.23 0)
 			(hide yes)
 			(show_name no)
@@ -8975,170 +5768,7 @@
 		(instances
 			(project "logic_board"
 				(path "/7ebc9e91-94ff-4063-8bf1-fb16b7f8d1cd/d92a56c9-9ed6-4757-a6de-fbf2034c2fdd"
-					(reference "J7")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 247.65 106.68 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "ed0c51fb-f2fe-4a84-965f-d6ef2ee4e47c")
-		(property "Reference" "#PWR058"
-			(at 247.65 113.03 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 247.65 111.76 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 247.65 106.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 247.65 106.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 247.65 106.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "4b09e6e9-4823-49f0-a3dc-9465168dcfa2")
-		)
-		(instances
-			(project "logic_board"
-				(path "/7ebc9e91-94ff-4063-8bf1-fb16b7f8d1cd/d92a56c9-9ed6-4757-a6de-fbf2034c2fdd"
-					(reference "#PWR058")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector_Generic:Conn_01x03")
-		(at 209.55 118.11 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "f77de96e-17e5-43a4-ae09-983aaade7d3e")
-		(property "Reference" "J13"
-			(at 212.09 116.8399 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "Molex Pin-Lock"
-			(at 212.09 119.3799 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 209.55 118.11 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 209.55 118.11 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 209.55 118.11 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "9e633431-e1a1-4e82-a72c-ab5eed225743")
-		)
-		(pin "3"
-			(uuid "c41ed642-d11d-4b1b-bdd8-5840ee49df59")
-		)
-		(pin "1"
-			(uuid "b167f13a-9d4e-426b-a415-8a101191ff16")
-		)
-		(instances
-			(project "logic_board"
-				(path "/7ebc9e91-94ff-4063-8bf1-fb16b7f8d1cd/d92a56c9-9ed6-4757-a6de-fbf2034c2fdd"
-					(reference "J13")
+					(reference "J7(RTD)")
 					(unit 1)
 				)
 			)
@@ -9217,84 +5847,6 @@
 			(project "logic_board"
 				(path "/7ebc9e91-94ff-4063-8bf1-fb16b7f8d1cd/d92a56c9-9ed6-4757-a6de-fbf2034c2fdd"
 					(reference "#PWR010")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 247.65 64.77 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "ffb88565-5049-4be4-b47b-4f3d358ce0df")
-		(property "Reference" "#PWR055"
-			(at 247.65 71.12 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 247.65 69.85 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 247.65 64.77 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 247.65 64.77 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 247.65 64.77 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "35af7513-e3e6-489b-9410-bd8316b324b5")
-		)
-		(instances
-			(project "logic_board"
-				(path "/7ebc9e91-94ff-4063-8bf1-fb16b7f8d1cd/d92a56c9-9ed6-4757-a6de-fbf2034c2fdd"
-					(reference "#PWR055")
 					(unit 1)
 				)
 			)

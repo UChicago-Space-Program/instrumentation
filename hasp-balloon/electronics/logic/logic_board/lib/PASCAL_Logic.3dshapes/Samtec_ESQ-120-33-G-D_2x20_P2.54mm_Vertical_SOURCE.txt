@@ -1,0 +1,10 @@
+Samtec_ESQ-120-33-G-D_2x20_P2.54mm_Vertical.step
+
+Simplified model (plain boxes) made for the PASCAL logic board on 2026-11-28, not Samtec's own model.
+Dimensions from Samtec's ESQ drawing (https://suddendocs.samtec.com/prints/esq-1xx-xx-x-x-xxx-xx-x-xx-mkt.pdf):
+- body 16.13 mm tall = an 8.51 mm socket body on three 2.54 mm spacer bodies (lead style -33, 0.635")
+- 0.64 mm square tails, 2.29 mm long (0.090")
+- outline 50.8 x 5.08 mm (standard 2-row, 2.54 mm socket outline)
+Entry pockets are cosmetic. Orientation: KiCad convention, board top at z = 0, body up, tails down, pin 1 at the
+origin, odd pins along +x, even pins at y = -2.54. Used in RaspberryPi_5_HAT_2x20_Socket_Samtec_ESQ-120-33_19mm_MountingHoles
+rotated 180 deg about x and offset -1.6 mm, so it hangs under the board.
